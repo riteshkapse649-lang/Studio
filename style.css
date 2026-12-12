@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+#hero{
+      height: 100vh;
+    background-image: url("https://images.pexels.com/photos/30727787/pexels-photo-30727787.jpeg");
+    background-size: cover;
+    background-position: center;
+  
+}
+#new{
+    height: 100vh;
+    /* color: rgba(255, 255, 0, 0.351); */
+}
+.icon-cicle{
+    width: 15rem;
+    height: 10rem;
+  border-radius: 50%;
+  padding: 5rem ;
+}
+
+.img-circle{
+      /* width: 15rem; */
+    border-radius: 50%;
+    /* padding: 5rem ; */
+    height: 10rem;
+    /* background- */
+}
+
+.new-circle{
+    border-radius: 50%;
+    /* width: 15rem;
+    height: 10rem; */
+  padding: 3rem ;
+
+}
+.c-color{
+    color: white;
+}
